@@ -10,9 +10,11 @@ Aucun build : HTML + CSS + JS natifs, ouverts directement. Ne pas introduire de 
   chaîne visible doit avoir les deux attributs, sinon elle reste en français quand on passe en EN.
 - Le menu passe en burger sous 900 px (8 liens ne tiennent pas entre 761 et 900 px).
 - Images des projets : `assets/projects/*.jpg`, vraies captures Playwright des sites en ligne.
+- `index.html` : section `home-live` en 3 colonnes (repli 2 colonnes sous 1000 px, 1 sous 760 px).
+  Toute nouvelle carte doit garder les attributs `data-fr` / `data-en`.
 
 ## Pages
-- `realisations.html` : projets réels en ligne (DENTSU DARK AI, DENTSU MINI BOT) + support du dev.
+- `realisations.html` : projets réels en ligne (DENTSU DARK AI, DENTSU MINI BOT, DENTSU-SONORA) + support du dev.
 - `collaborations.html` : VARNOX TECH, TRASHCORE, CID ERROR 404. Liens officiels à ajouter
   quand les partenaires les fournissent (un encart le dit explicitement).
 - `projets.html` : concepts visuels de démonstration, conservés tels quels.
@@ -25,3 +27,5 @@ Aucun build : HTML + CSS + JS natifs, ouverts directement. Ne pas introduire de 
 ## Git
 - Dépôt distant : https://github.com/kinggggg444/kinggggg444.github.io (branche `main`).
 - L'utilisateur écrit en français : répondre en français, même si le site reste bilingue.
+- Authentification : `git` utilise le helper `../.gh/git-credential-helper.sh` (jeton hors dépôt,
+  jamais commité). `git push` sur `main` fonctionne sans redemander de code.

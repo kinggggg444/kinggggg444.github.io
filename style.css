@@ -75,7 +75,7 @@ html[data-theme=dark] .live-pill{background:#123726;color:#6fe0a5}
 }
 
 /* Bande réalisations de l’accueil */
-.home-live{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.home-live{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .home-live-card{display:block;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--paper);transition:transform .24s,box-shadow .24s,border-color .24s}
 .home-live-card:hover{transform:translateY(-4px);border-color:#d3c3f0;box-shadow:0 18px 38px #36254d0e}
 .home-live-shot{position:relative;display:block;height:230px;overflow:hidden;background:#0f0c13}
@@ -86,4 +86,5 @@ html[data-theme=dark] .live-pill{background:#123726;color:#6fe0a5}
 .home-live-body b{font:700 16px Manrope,sans-serif;letter-spacing:-.04em}
 .home-live-body>span{color:var(--muted);font-size:11px;line-height:1.6}
 .home-live-body u{margin-top:7px;color:var(--purple);font-size:10px;font-weight:700;text-decoration:none}
+@media(max-width:1000px){.home-live{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.home-live{grid-template-columns:1fr}.home-live-shot{height:205px}}
