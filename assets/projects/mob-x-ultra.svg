@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Aperçu de Mob-X-Ultra : jumelage WhatsApp par code à 8 caractères">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0918"/>
+      <stop offset=".52" stop-color="#17102e"/>
+      <stop offset="1" stop-color="#2a1548"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7b5cff"/>
+      <stop offset=".55" stop-color="#c46be0"/>
+      <stop offset="1" stop-color="#ff9a76"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f74ff"/>
+      <stop offset=".5" stop-color="#e07ad0"/>
+      <stop offset="1" stop-color="#ffb088"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7b5cff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7b5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowP" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff8f6b" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#ff8f6b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#28d17c" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#28d17c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity=".08"/>
+    </pattern>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#dots)"/>
+  <circle cx="1210" cy="90" r="540" fill="url(#glowV)"/>
+  <circle cx="170" cy="850" r="520" fill="url(#glowP)"/>
+  <circle cx="520" cy="720" r="360" fill="url(#glowG)"/>
+
+  <!-- Colonne marque -->
+  <rect x="70" y="108" width="96" height="96" rx="28" fill="url(#brand)"/>
+  <text x="118" y="171" text-anchor="middle" font-family="Manrope, 'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-1">MX</text>
+  <text x="160" y="104" font-size="20" fill="#ffcf9f">✦</text>
+  <text x="70" y="262" font-family="Manrope, 'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Mob-X-Ultra</text>
+  <text x="70" y="296" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#b9b0d6">Assistant WhatsApp · jumelage instantané</text>
+
+  <g font-family="'DM Sans', 'Segoe UI', Arial, sans-serif">
+    <rect x="70" y="342" width="380" height="86" rx="20" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="96" y="384" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff">204</text>
+    <text x="96" y="410" font-size="15" fill="#b9b0d6">commandes prêtes à l’emploi</text>
+
+    <rect x="70" y="442" width="380" height="86" rx="20" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="96" y="484" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff">9</text>
+    <text x="96" y="510" font-size="15" fill="#b9b0d6">catégories : média, IA, groupes…</text>
+
+    <rect x="70" y="542" width="380" height="86" rx="20" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="96" y="584" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="32" font-weight="800" fill="#ffffff">24/7</text>
+    <text x="96" y="610" font-size="15" fill="#b9b0d6">ton bot reste en ligne</text>
+  </g>
+
+  <text x="70" y="704" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="17" fill="#8f86ad">mob-x-ultra.vercel.app</text>
+  <text x="70" y="734" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="15" fill="#7f7799">Connexion · compte e-mail · code à 8 caractères</text>
+
+  <!-- Fenêtre navigateur -->
+  <rect x="510" y="118" width="860" height="720" rx="26" fill="#000000" fill-opacity=".55" filter="url(#blur)"/>
+  <rect x="510" y="90" width="860" height="720" rx="26" fill="#100d20" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.5"/>
+  <rect x="510" y="90" width="860" height="58" rx="26" fill="#181430"/>
+  <rect x="510" y="122" width="860" height="26" fill="#181430"/>
+  <circle cx="542" cy="119" r="7" fill="#ff5f57"/>
+  <circle cx="564" cy="119" r="7" fill="#febc2e"/>
+  <circle cx="586" cy="119" r="7" fill="#28c840"/>
+  <rect x="630" y="104" width="420" height="30" rx="15" fill="#0d0b1a"/>
+  <text x="840" y="124" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" fill="#9a90b8">mob-x-ultra.vercel.app</text>
+  <line x1="510" y1="148" x2="1370" y2="148" stroke="#ffffff" stroke-opacity=".08"/>
+
+  <!-- En-tête de page -->
+  <rect x="548" y="170" width="34" height="34" rx="11" fill="url(#brand)"/>
+  <text x="565" y="194" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff">MX</text>
+  <text x="594" y="195" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" letter-spacing="-.5">Mob-X-Ultra</text>
+  <rect x="1214" y="172" width="120" height="32" rx="16" fill="#123726"/>
+  <circle cx="1235" cy="188" r="5" fill="#28b96c"/>
+  <text x="1250" y="194" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#6fe0a5">En ligne</text>
+  <line x1="548" y1="228" x2="1332" y2="228" stroke="#ffffff" stroke-opacity=".1"/>
+
+  <!-- Titre -->
+  <text x="548" y="290" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-1.2">Jumelage WhatsApp</text>
+  <text x="548" y="326" font-family="'DM Sans', Arial, sans-serif" font-size="19" fill="#b9b0d6">Ton WhatsApp en ligne, en moins d’une minute.</text>
+
+  <!-- Carte de jumelage -->
+  <rect x="548" y="360" width="784" height="400" rx="22" fill="#17132b" stroke="#ffffff" stroke-opacity=".12"/>
+  <text x="580" y="400" font-family="'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#cfc7e6">Numéro WhatsApp à relier</text>
+  <rect x="580" y="416" width="430" height="54" rx="14" fill="#0f0c1c" stroke="#6b4fd0" stroke-width="1.5"/>
+  <text x="602" y="450" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="20" fill="#ffffff">+242 06 123 4567</text>
+  <rect x="1026" y="416" width="274" height="54" rx="14" fill="url(#brand)"/>
+  <text x="1163" y="449" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Recevoir le code</text>
+
+  <text x="580" y="512" font-family="'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#cfc7e6">Ton code de jumelage</text>
+  <rect x="580" y="528" width="430" height="92" rx="16" fill="#0f0c1c" stroke="url(#stroke)" stroke-width="2"/>
+  <text x="795" y="588" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="6">K7M2-9QXF</text>
+  <rect x="1026" y="528" width="274" height="92" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/>
+  <text x="1163" y="571" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Copier le code</text>
+  <text x="1163" y="596" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="13" fill="#9a90b8">valable quelques minutes</text>
+
+  <!-- Étapes -->
+  <circle cx="598" cy="668" r="13" fill="#2a1f52"/>
+  <text x="598" y="673" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="800" fill="#cabaff">1</text>
+  <text x="620" y="674" font-family="'DM Sans', Arial, sans-serif" font-size="16" fill="#d9d2ee">Reçois ton code à 8 caractères</text>
+
+  <circle cx="598" cy="698" r="13" fill="#2a1f52"/>
+  <text x="598" y="703" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="800" fill="#cabaff">2</text>
+  <text x="620" y="704" font-family="'DM Sans', Arial, sans-serif" font-size="16" fill="#d9d2ee">WhatsApp › Appareils liés › Lier avec un numéro de téléphone</text>
+
+  <circle cx="598" cy="728" r="13" fill="#2a1f52"/>
+  <text x="598" y="733" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="800" fill="#cabaff">3</text>
+  <text x="620" y="734" font-family="'DM Sans', Arial, sans-serif" font-size="16" fill="#d9d2ee">Le bot est en ligne : tape .menu dans une discussion</text>
+</svg>

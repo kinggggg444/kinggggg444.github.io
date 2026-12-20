@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" width="1440" height="600" role="img" aria-label="Schéma : Ban Bot WhatsApp V3 sur Telegram — de la commande au suivi de la demande">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111c"/>
+      <stop offset=".55" stop-color="#0c1b2b"/>
+      <stop offset="1" stop-color="#1c0f1f"/>
+    </linearGradient>
+    <linearGradient id="gradRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b81"/>
+      <stop offset="1" stop-color="#c2183f"/>
+    </linearGradient>
+    <linearGradient id="gradBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4dc3ff"/>
+      <stop offset="1" stop-color="#2a7fe0"/>
+    </linearGradient>
+    <linearGradient id="gradTitle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4dc3ff"/>
+      <stop offset=".55" stop-color="#9a8cff"/>
+      <stop offset="1" stop-color="#ff6b81"/>
+    </linearGradient>
+    <radialGradient id="glowB" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2aabee" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#2aabee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff4d6d" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="600" fill="url(#bg)"/>
+  <rect width="1440" height="600" fill="url(#dots)"/>
+  <circle cx="180" cy="60" r="420" fill="url(#glowB)"/>
+  <circle cx="1280" cy="580" r="400" fill="url(#glowR)"/>
+
+  <text x="70" y="86" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#8fd0ff" letter-spacing="2">BAN BOT WHATSAPP V3 · TELEGRAM</text>
+  <text x="70" y="136" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="42" font-weight="800" fill="url(#gradTitle)" letter-spacing="-1.2">De la commande au suivi, dans un seul chat</text>
+
+  <!-- Étape 1 -->
+  <rect x="70" y="196" width="292" height="304" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13" stroke-width="1.5"/>
+  <circle cx="122" cy="250" r="26" fill="url(#gradBlue)"/>
+  <text x="122" y="257" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="800" fill="#06131f">1</text>
+  <text x="98" y="320" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff">Tu ouvres le bot</text>
+  <text x="98" y="354" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">Sur Telegram, tu démarres</text>
+  <text x="98" y="378" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">@ban_bot_whatsapp_v3bot</text>
+  <text x="98" y="402" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">avec /start : le menu et les</text>
+  <text x="98" y="426" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">boutons s’affichent.</text>
+
+  <path d="M372 348 H414" stroke="#8fd0ff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M406 338 L418 348 L406 358" fill="none" stroke="#8fd0ff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Étape 2 -->
+  <rect x="428" y="196" width="292" height="304" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#8fd0ff" stroke-opacity=".32" stroke-width="1.5"/>
+  <circle cx="480" cy="250" r="26" fill="url(#gradRed)"/>
+  <text x="480" y="257" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">2</text>
+  <text x="456" y="320" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff">Tu envoies la commande</text>
+  <text x="456" y="354" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14.5" fill="#ffb3c1">/ban +242 06 123 4567</text>
+  <text x="456" y="386" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">ou /script pour recevoir le</text>
+  <text x="456" y="410" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">fichier curl -sS + JS prêt</text>
+  <text x="456" y="434" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">à l’emploi.</text>
+
+  <path d="M730 348 H772" stroke="#8fd0ff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M764 338 L776 348 L764 358" fill="none" stroke="#8fd0ff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Étape 3 -->
+  <rect x="786" y="196" width="292" height="304" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13" stroke-width="1.5"/>
+  <circle cx="838" cy="250" r="26" fill="url(#gradBlue)"/>
+  <text x="838" y="257" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="800" fill="#06131f">3</text>
+  <text x="814" y="320" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff">Le bot exécute</text>
+  <text x="814" y="354" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">La demande part vers le</text>
+  <text x="814" y="378" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">service : les numéros sont</text>
+  <text x="814" y="402" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">traités un par un, avec un</text>
+  <text x="814" y="426" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">statut clair à chaque fois.</text>
+
+  <path d="M1088 348 H1130" stroke="#8fd0ff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1122 338 L1134 348 L1122 358" fill="none" stroke="#8fd0ff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Étape 4 -->
+  <rect x="1144" y="196" width="226" height="304" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#7fe0a8" stroke-opacity=".32" stroke-width="1.5"/>
+  <circle cx="1196" cy="250" r="26" fill="#1f9c5b"/>
+  <text x="1196" y="257" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">4</text>
+  <text x="1172" y="320" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff">Suivi &amp; support</text>
+  <text x="1172" y="354" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">Chaque demande a son</text>
+  <text x="1172" y="378" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">statut dans le chat.</text>
+  <text x="1172" y="402" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#b7c7d6">Besoin d’aide ?</text>
+  <text x="1172" y="426" font-family="'DM Sans', Arial, sans-serif" font-size="15.5" fill="#8fd0ff">t.me/Natsu_or_Dentsu</text>
+
+  <text x="70" y="558" font-family="'DM Sans', Arial, sans-serif" font-size="15" fill="#7d8fa3">Outil de modération : à utiliser pour signaler des numéros indésirables, dans le respect des règles de WhatsApp et de Telegram.</text>
+</svg>

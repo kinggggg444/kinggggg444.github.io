@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-label="Méthode Termux : installer Node.js et lancer le bot Mob-X-Ultra depuis le téléphone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08100e"/>
+      <stop offset=".55" stop-color="#0d1a18"/>
+      <stop offset="1" stop-color="#111822"/>
+    </linearGradient>
+    <linearGradient id="gradGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ff0ad"/>
+      <stop offset="1" stop-color="#2bb8d6"/>
+    </linearGradient>
+    <radialGradient id="glowG" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3ddc84" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#3ddc84" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowT" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2bb8d6" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#2bb8d6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity=".06"/>
+    </pattern>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#dots)"/>
+  <circle cx="1220" cy="120" r="520" fill="url(#glowG)"/>
+  <circle cx="180" cy="860" r="500" fill="url(#glowT)"/>
+
+  <!-- Téléphone -->
+  <rect x="150" y="80" width="420" height="790" rx="54" fill="#000000" fill-opacity=".55" filter="url(#blur)"/>
+  <rect x="140" y="60" width="420" height="790" rx="54" fill="#07090b" stroke="#ffffff" stroke-opacity=".16" stroke-width="3"/>
+  <rect x="158" y="78" width="384" height="754" rx="40" fill="#0b0d0e"/>
+  <rect x="290" y="90" width="120" height="22" rx="11" fill="#000000"/>
+  <text x="180" y="146" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="800" fill="#6f7f79" letter-spacing="2.4">TERMUX</text>
+  <circle cx="508" cy="141" r="5" fill="#3ddc84"/>
+
+  <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14.5">
+    <text x="178" y="190" fill="#3ddc84">~ $</text>
+    <text x="216" y="190" fill="#e8f1ee">pkg update -y &amp;&amp; pkg upgrade -y</text>
+    <text x="178" y="216" fill="#7f9c8f">✓ paquets à jour</text>
+
+    <text x="178" y="250" fill="#3ddc84">~ $</text>
+    <text x="216" y="250" fill="#e8f1ee">pkg install nodejs git -y</text>
+    <text x="178" y="276" fill="#7f9c8f">✓ node v22 · git 2.45</text>
+
+    <text x="178" y="310" fill="#3ddc84">~ $</text>
+    <text x="216" y="310" fill="#e8f1ee">unzip mob-x-ultra.zip -d bot</text>
+
+    <text x="178" y="344" fill="#3ddc84">~ $</text>
+    <text x="216" y="344" fill="#e8f1ee">cd bot &amp;&amp; npm install</text>
+    <text x="178" y="370" fill="#7f9c8f">✓ 148 paquets installés</text>
+
+    <text x="178" y="404" fill="#3ddc84">~ $</text>
+    <text x="216" y="404" fill="#e8f1ee">node index.js</text>
+    <text x="178" y="430" fill="#7f9c8f">▲ Mob-X-Ultra · démarrage…</text>
+  </g>
+
+  <rect x="176" y="478" width="348" height="232" rx="18" fill="#10201a" stroke="#3ddc84" stroke-opacity=".4"/>
+  <text x="198" y="520" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff" letter-spacing="-.4">Mob-X-Ultra</text>
+  <circle cx="494" cy="512" r="6" fill="#28b96c"/>
+  <g font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">
+    <text x="198" y="554" font-size="14.5" fill="#6fe0a5">● En ligne · 24/7</text>
+    <text x="198" y="588" font-size="17" font-weight="700" fill="#e8f1ee">Code : K7M2-9QXF</text>
+    <text x="198" y="618" font-size="14" fill="#9fbcae">WhatsApp › Appareils liés</text>
+    <text x="198" y="642" font-size="14" fill="#9fbcae">› Lier avec un numéro</text>
+    <text x="198" y="680" font-size="14.5" fill="#ffd08a">Tape .menu dans WhatsApp</text>
+  </g>
+
+  <!-- Colonne droite -->
+  <rect x="620" y="112" width="336" height="42" rx="21" fill="#3ddc84" fill-opacity=".12" stroke="#3ddc84" stroke-opacity=".45"/>
+  <text x="642" y="139" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="14" font-weight="800" fill="#7ff0ad" letter-spacing="1.6">MÉTHODE TERMUX · NODE.JS</text>
+
+  <text x="620" y="234" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-1.8">Ton bot WhatsApp</text>
+  <text x="620" y="300" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="56" font-weight="800" fill="url(#gradGreen)" letter-spacing="-1.8">dans ta poche.</text>
+
+  <circle cx="640" cy="364" r="19" fill="#3ddc84"/>
+  <text x="640" y="370" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="17" font-weight="800" fill="#06140d">1</text>
+  <text x="678" y="372" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Installer Termux</text>
+  <text x="678" y="398" font-family="'DM Sans', Arial, sans-serif" font-size="16" fill="#93a6a0">depuis F-Droid, la version officielle</text>
+
+  <circle cx="640" cy="440" r="19" fill="#3ddc84"/>
+  <text x="640" y="446" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="17" font-weight="800" fill="#06140d">2</text>
+  <text x="678" y="448" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Installer Node.js et Git</text>
+  <text x="678" y="474" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15.5" fill="#93a6a0">pkg install nodejs git -y</text>
+
+  <circle cx="640" cy="516" r="19" fill="#3ddc84"/>
+  <text x="640" y="522" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="17" font-weight="800" fill="#06140d">3</text>
+  <text x="678" y="524" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Décompresser le bot</text>
+  <text x="678" y="550" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15.5" fill="#93a6a0">unzip mob-x-ultra.zip -d bot</text>
+
+  <circle cx="640" cy="592" r="19" fill="#3ddc84"/>
+  <text x="640" y="598" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="17" font-weight="800" fill="#06140d">4</text>
+  <text x="678" y="600" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Lancer le bot</text>
+  <text x="678" y="626" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15.5" fill="#93a6a0">cd bot &amp;&amp; npm install &amp;&amp; node index.js</text>
+
+  <rect x="620" y="668" width="730" height="60" rx="16" fill="#0b1114" stroke="#ffffff" stroke-opacity=".1"/>
+  <text x="644" y="704" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="17" fill="#a7f3c9">~ $ node index.js</text>
+  <text x="850" y="704" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="17" fill="#7ff0ad">● Mob-X-Ultra en ligne</text>
+
+  <text x="620" y="776" font-family="'DM Sans', Arial, sans-serif" font-size="15" fill="#6f827c">Guide complet et commandes à copier : documentation.html · section Termux</text>
+</svg>
