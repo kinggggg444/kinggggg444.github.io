@@ -48,3 +48,10 @@ Aucun build : HTML + CSS + JS natifs, ouverts directement. Ne pas introduire de 
 - L'utilisateur écrit en français : répondre en français, même si le site reste bilingue.
 - Authentification : `git` utilise le helper `../.gh/git-credential-helper.sh` (jeton hors dépôt,
   jamais commité). `git push` sur `main` fonctionne sans redemander de code.
+
+## Déploiement (mise à jour 23/12/2026)
+- Le domaine `iodentsu.thedev.id` n'a plus de DNS : le fichier `CNAME` a été supprimé et le domaine
+  personnalisé retiré des réglages GitHub Pages (HTTPS forcé). Le site est servi sur
+  https://kinggggg444.github.io/ (Pages construit depuis `main`).
+- Pour remettre le domaine un jour : recréer le DNS `CNAME iodentsu` → `kinggggg444.github.io`,
+  puis remettre `CNAME` (contenu `iodentsu.thedev.id`) et déclarer le domaine dans Pages.
